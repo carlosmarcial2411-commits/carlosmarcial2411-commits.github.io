@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carlos Reta portfolio</title>
+<meta name="claude:search" content="Portfolio personal de un estudiante de Ingeniería en Sistemas que desarrolla backends en Python. Presenta su perfil, sus conocimientos, sus proyectos explicados con su stack y enlaces, su experiencia y sus datos de contacto, en español e inglés. Estilo editorial blanco con tipografía serif, rojo y azul pizarra; también se lo llama página personal, sitio de portafolio o CV web.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#e9eef1);--mute:light-dark(#4a5560,#a7b4bd);--red:light-dark(#e3120b,#ff5a4f);--slate:light-dark(#2e6f8e,#7bb6d3);--pane:light-dark(#e3ecf0,#1a2830);--rule:light-dark(#121212,#3a4a54)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:700;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4vw,44px)}h3{font-size:clamp(22px,2.6vw,28px)}
+a{color:inherit}p{margin:0 0 12px}code,pre,.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+.band{padding-block:clamp(36px,6vw,80px);padding-inline:max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+:root[lang=es] [lang=en],:root[lang=en] [lang=es]{display:none!important}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border:2px solid var(--ink);font-weight:600;text-decoration:none;background:transparent;color:var(--ink);font-size:15px;cursor:pointer}
+.btn.main{background:var(--red);border-color:var(--red);color:#fff}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--slate);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:60px;padding-inline:max(5vw,16px);max-width:none}
+.tab{background:var(--red);color:#fff;font:700 15px/1 "Source Serif 4",serif;padding:10px 12px;text-decoration:none}
+nav .links{display:flex;gap:18px;margin-left:auto;overflow-x:auto}
+nav .links a{text-decoration:none;font-size:15px;font-weight:500;flex:none;padding:10px 0}
+nav .links a:hover{color:var(--red)}
+#lang{min-height:40px;min-width:52px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer}
+@media(max-width:640px){nav .links{display:none}#lang{margin-left:auto}}
+</style>
+<nav><div class="wrap">
+  <a class="tab" href="#inicio">Carlos Reta</a>
+  <div class="links">
+    <a href="#sobre-mi"><span lang="es">Sobre mí</span><span lang="en">About</span></a>
+    <a href="#proyectos"><span lang="es">Proyectos</span><span lang="en">Projects</span></a>
+    <a href="#conocimientos"><span lang="es">Conocimientos</span><span lang="en">Skills</span></a>
+    <a href="#experiencia"><span lang="es">Experiencia</span><span lang="en">Experience</span></a>
+    <a href="#contacto"><span lang="es">Contacto</span><span lang="en">Contact</span></a>
+  </div>
+  <button id="lang" type="button" aria-label="Cambiar idioma / Change language"><span lang="es">EN</span><span lang="en">ES</span></button>
+</div></nav>
+
+<style>
+#inicio{border-bottom:1px solid var(--rule)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.who{font-weight:600;color:var(--slate);margin-bottom:14px;font-size:17px}
+.hero h1{font-size:clamp(36px,5vw,54px)}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--mute);margin:20px 0 26px;max-width:60ch}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.art{background:var(--pane);aspect-ratio:1/0.86;width:100%;display:block}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header id="inicio" class="band"><div class="wrap hero">
+  <div>
+    <p class="who">Carlos Valentin Reta Marcial · San Rafael, Mendoza, Argentina</p>
+    <h1><span lang="es">Desarrollador backend en Python y estudiante de Ingeniería en Sistemas</span><span lang="en">Python backend developer and Information Systems Engineering student</span></h1>
+    <p class="lead"><span lang="es">Construyo APIs y herramientas de datos con FastAPI, SQL y Docker, con tests automatizados y CI desde el primer commit. Busco un trabajo remoto en backend, datos o entrenamiento de IA.</span><span lang="en">I build APIs and data tools with FastAPI, SQL and Docker, with automated tests and CI from the first commit. I'm looking for a remote role in backend development, data or AI training.</span></p>
+    <div class="acts">
+      <a class="btn main" href="#proyectos"><span lang="es">Ver proyectos</span><span lang="en">See projects</span></a>
+      <a class="btn" href="Carlos-Reta-Resume-EN.pdf" target="_blank" rel="noopener"><span lang="es">CV en inglés (PDF)</span><span lang="en">Resume (PDF)</span></a>
+      <a class="btn" href="https://github.com/carlosmarcial2411-commits" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/carlos-valentin-reta-marcial-a3604b28a" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+  <svg class="art" viewBox="0 0 560 480" role="img" aria-label="Ilustración: una terminal que registra una venta y busca prospectos, junto a una base de datos con un candado">
+    <defs>
+      <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b84a8"/><stop offset="1" stop-color="#2e6f8e"/></linearGradient>
+      <linearGradient id="g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#245a74"/><stop offset=".55" stop-color="#3b84a8"/><stop offset="1" stop-color="#245a74"/></linearGradient>
+    </defs>
+    <ellipse cx="300" cy="446" rx="230" ry="16" fill="#121212" opacity=".12"/>
+    <!-- database -->
+    <g transform="translate(360 210)">
+      <ellipse cx="80" cy="232" rx="92" ry="12" fill="#121212" opacity=".16"/>
+      <path d="M0 30v170c0 17 36 30 80 30s80-13 80-30V30z" fill="url(#g2)"/>
+      <path d="M0 87c0 17 36 30 80 30s80-13 80-30M0 144c0 17 36 30 80 30s80-13 80-30" fill="none" stroke="#1d4a60" stroke-width="3"/>
+      <ellipse cx="80" cy="30" rx="80" ry="30" fill="#8fc0d8"/>
+      <ellipse cx="80" cy="30" rx="62" ry="20" fill="#6aa7c4"/>
+      <text x="80" y="214" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" font-weight="700" fill="#fff">PostgreSQL</text>
+      <!-- lock -->
+      <g transform="translate(46 70)">
+        <path d="M14 30V20a20 20 0 0 1 40 0v10" fill="none" stroke="#f3f6f8" stroke-width="8" stroke-linecap="round"/>
+        <rect x="0" y="28" width="68" height="54" rx="8" fill="#e3120b"/>
+        <rect x="0" y="28" width="68" height="12" rx="6" fill="#ff4b3e"/>
+        <circle cx="34" cy="52" r="7" fill="#7a0905"/><rect x="31" y="54" width="6" height="14" rx="3" fill="#7a0905"/>
+      </g>
+    </g>
+    <!-- terminal -->
+    <g transform="translate(24 40)">
+      <rect x="8" y="10" width="372" height="300" rx="14" fill="#121212" opacity=".18"/>
+      <rect width="372" height="300" rx="14" fill="#121212"/>
+      <rect width="372" height="38" rx="14" fill="#2a3138"/><rect y="24" width="372" height="14" fill="#2a3138"/>
+      <circle cx="22" cy="19" r="6" fill="#e3120b"/><circle cx="42" cy="19" r="6" fill="#e8b43a"/><circle cx="62" cy="19" r="6" fill="#4fb37a"/>
+      <g font-family="JetBrains Mono,monospace" font-size="13.5">
+        <text x="20" y="72" fill="#8fc0d8">$ <tspan fill="#fff">POST /ventas</tspan></text>
+        <text x="20" y="98" fill="#9aa6af">  SELECT … FOR UPDATE</text>
+        <text x="20" y="122" fill="#9aa6af">  stock validado y descontado</text>
+        <text x="20" y="146" fill="#7bd49a">  ✓ venta confirmada</text>
+        <text x="20" y="188" fill="#8fc0d8">$ <tspan fill="#fff">prospectos buscar</tspan></text>
+        <text x="20" y="212" fill="#9aa6af">  --rubro limpieza</text>
+        <text x="20" y="236" fill="#9aa6af">  --ciudad "Houston, TX"</text>
+        <text x="20" y="266" fill="#7bd49a">  nuevos: 138</text>
+        <rect x="128" y="254" width="9" height="16" fill="#e3120b"/>
+      </g>
+    </g>
+    <!-- test badge -->
+    <g transform="translate(70 372)">
+      <rect x="4" y="5" width="214" height="52" rx="26" fill="#121212" opacity=".16"/>
+      <rect width="214" height="52" rx="26" fill="#fff" stroke="#121212" stroke-width="2"/>
+      <circle cx="28" cy="26" r="15" fill="#4fb37a"/><path d="M21 26l5 5 9-10" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="54" y="32" font-family="Inter,sans-serif" font-size="16" font-weight="700" fill="#121212">64 tests · CI ok</text>
+    </g>
+  </svg>
+</div></header>
+
+<style>
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--rule)}
+.facts div{padding:22px max(2vw,16px);border-right:1px solid var(--rule)}.facts div:last-child{border-right:0}
+.facts b{display:block;font:700 clamp(26px,3vw,36px)/1.1 "Source Serif 4",serif;color:var(--red)}
+.facts span{color:var(--mute);font-size:15px}
+@media(max-width:820px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--rule)}}
+</style>
+<section class="facts" aria-label="Datos clave">
+  <div><b>3.<sup>er</sup> año</b><span lang="es">Ing. en Sistemas, UTN San Rafael · promedio 7,5</span><span lang="en">Systems Engineering, UTN · GPA 7.5/10</span></div>
+  <div><b>2</b><span lang="es">proyectos propios publicados, con demo y código</span><span lang="en">personal projects published, with demo and code</span></div>
+  <div><b>64</b><span lang="es">tests automatizados que corren en cada push</span><span lang="en">automated tests running on every push</span></div>
+  <div><b>B1</b><span lang="es">inglés intermedio · español nativo</span><span lang="en">intermediate English · native Spanish</span></div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px)}
+.two .txt{font-size:17px;max-width:68ch}
+.how{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:var(--rule);border:2px solid var(--rule)}
+.how div{background:var(--pane);padding:20px}
+.how h3{font-size:20px;margin-bottom:6px}.how p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:820px){.two,.how{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="sobre-mi" class="band"><div class="wrap two">
+  <div>
+    <h2><span lang="es">Sobre mí</span><span lang="en">About me</span></h2>
+  </div>
+  <div class="txt">
+    <p lang="es">Soy estudiante de 3.<sup>er</sup> año de Ingeniería en Sistemas de Información en la UTN Facultad Regional San Rafael. Desde 2023 trabajo en Shaaron Studio, un comercio de insumos profesionales, en ventas, operaciones digitales y contenido. Ahí vi de cerca problemas reales, como un stock que se controlaba a mano, y de eso salió mi primer proyecto.</p>
+    <p lang="en">I'm a third-year Information Systems Engineering student at UTN San Rafael (Argentina). Since 2023 I've worked at Shaaron Studio, a professional-supplies business, in sales, digital operations and content. There I saw real problems up close, like stock tracked by hand, and that became my first project.</p>
+    <p lang="es">Me gusta el backend y los datos: diseñar la base, escribir el SQL, probarlo y dejarlo andando en un servidor. Puedo trabajar jornada completa o parcial, con horario flexible, como contratista.</p>
+    <p lang="en">I enjoy backend and data work: designing the schema, writing the SQL, testing it and getting it running on a server. I can work full time or part time, with flexible hours, as a contractor.</p>
+    <h3 style="margin:28px 0 14px"><span lang="es">Cómo trabajo</span><span lang="en">How I work</span></h3>
+    <div class="how">
+      <div><h3><span lang="es">Datos consistentes</span><span lang="en">Consistent data</span></h3><p lang="es">Uso transacciones y bloqueo de filas para que dos operaciones al mismo tiempo no rompan el stock.</p><p lang="en">I use transactions and row locks so two simultaneous operations can't break the stock.</p></div>
+      <div><h3><span lang="es">Tests y CI</span><span lang="en">Tests and CI</span></h3><p lang="es">pytest, Ruff y GitHub Actions en cada push, contra SQLite y PostgreSQL.</p><p lang="en">pytest, Ruff and GitHub Actions on every push, against SQLite and PostgreSQL.</p></div>
+      <div><h3><span lang="es">Datos dentro de la ley</span><span lang="en">Data within the law</span></h3><p lang="es">Respeto robots.txt, los términos de cada API y las bajas de quien no quiere ser contactado.</p><p lang="en">I respect robots.txt, each API's terms and opt-outs from people who don't want to be contacted.</p></div>
+      <div><h3><span lang="es">IA con criterio</span><span lang="en">AI with judgment</span></h3><p lang="es">Uso herramientas de IA para avanzar más rápido, y reviso y entiendo cada cambio que entra.</p><p lang="en">I use AI tools to move faster, and I review and understand every change that goes in.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+#proyectos{background:var(--pane)}
+.phead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;margin-bottom:28px}
+.phead p{color:var(--mute);margin:0;max-width:52ch}
+.proj{background:var(--bg);border-top:4px solid var(--ink);padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);margin-bottom:28px}
+.proj .kind{color:var(--red);font-weight:600;font-size:15px;margin-bottom:8px}
+.proj h3{margin-bottom:12px}
+.proj ul{padding-left:20px;margin:12px 0}.proj li{margin-bottom:6px}
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+.stack span{font-size:13px;font-weight:600;padding:4px 10px;background:var(--pane);color:var(--slate)}
+.plinks{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+.term{background:#121212;color:#e9eef1;padding:18px;font-size:13.5px;line-height:1.7;margin:0;overflow-x:auto}
+.term .c{color:#8fc0d8}.term .g{color:#7bd49a}.term .m{color:#9aa6af}
+.flow{list-style:none;padding:0;margin:0;counter-reset:f}
+.flow li{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--pane)}
+.flow li::before{counter-increment:f;content:counter(f);flex:none;width:30px;height:30px;display:grid;place-items:center;background:var(--slate);color:#fff;font-weight:700;font-size:14px;border-radius:50%}
+.flow li:last-child::before{background:var(--red)}
+.bars{margin-top:16px}.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:10px;align-items:center;font-size:14px;margin-bottom:6px}
+.bar i{display:block;height:20px;background:var(--slate);color:#fff;font-style:normal;font-size:12px;font-weight:700;padding-left:6px;line-height:20px}
+.bar i.r{background:var(--red)}
+.cap{font-size:14px;color:var(--mute);margin:6px 0 0}
+@media(max-width:900px){.proj{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="proyectos" class="band"><div class="wrap">
+  <div class="phead">
+    <h2><span lang="es">Proyectos</span><span lang="en">Projects</span></h2>
+    <p lang="es">Cada uno resuelve un problema real, tiene el código abierto en GitHub y tests que corren solos.</p>
+    <p lang="en">Each one solves a real problem, has open code on GitHub and tests that run automatically.</p>
+  </div>
+
+  <article class="proj">
+    <div>
+      <p class="kind"><span lang="es">Proyecto personal · 2026 · en producción</span><span lang="en">Personal project · 2026 · live</span></p>
+      <h3><span lang="es">API de Ventas e Inventario</span><span lang="en">Sales &amp; Inventory API</span></h3>
+      <p lang="es">Una API REST para que un comercio maneje su catálogo, su stock, sus clientes y sus ventas, con reportes de facturación. Nació de ver en mi trabajo que el stock se controlaba a mano.</p>
+      <p lang="en">A REST API for a small business to manage its catalog, stock, customers and sales, with billing reports. It came from seeing stock tracked by hand at my job.</p>
+      <ul lang="es">
+        <li><b>Ventas transaccionales:</b> cada venta valida y descuenta el stock en una sola transacción. Si un producto no alcanza, no se guarda nada.</li>
+        <li><b>Sin sobreventa:</b> bloquea las filas con <code>SELECT … FOR UPDATE</code>, así dos ventas simultáneas no venden el mismo stock.</li>
+        <li><b>Anulaciones</b> que reponen el stock, baja lógica de productos y alertas de stock bajo.</li>
+        <li><b>Reportes en SQL:</b> facturación, ticket promedio, productos más vendidos y ventas por día.</li>
+        <li><b>18 tests</b> con pytest, en SQLite y PostgreSQL, en GitHub Actions.</li>
+      </ul>
+      <ul lang="en">
+        <li><b>Transactional sales:</b> each sale validates and decrements stock in a single transaction. If one product runs short, nothing is saved.</li>
+        <li><b>No overselling:</b> rows are locked with <code>SELECT … FOR UPDATE</code>, so two simultaneous sales can't sell the same stock.</li>
+        <li><b>Cancellations</b> that restore stock, soft delete for products and low-stock alerts.</li>
+        <li><b>SQL reports:</b> revenue, average ticket, best sellers and daily sales.</li>
+        <li><b>18 tests</b> with pytest, on SQLite and PostgreSQL, in GitHub Actions.</li>
+      </ul>
+      <div class="stack"><span>Python 3.12</span><span>FastAPI</span><span>Pydantic v2</span><span>SQLAlchemy 2</span><span>PostgreSQL 16</span><span>Docker</span><span>GitHub Actions</span><span>Render</span></div>
+      <div class="plinks">
+        <a class="btn main" href="https://ventas-inventario-api.onrender.com/docs" target="_blank" rel="noopener"><span lang="es">Probar la demo</span><span lang="en">Try the live demo</span></a>
+        <a class="btn" href="https://github.com/carlosmarcial2411-commits/ventas-inventario-api" target="_blank" rel="noopener"><span lang="es">Ver código</span><span lang="en">View code</span></a>
+      </div>
+      <p class="note" lang="es">La demo está en el plan gratuito de Render: la primera carga puede tardar alrededor de un minuto.</p>
+      <p class="note" lang="en">The demo runs on Render's free plan, so the first load can take about a minute.</p>
+    </div>
+    <div>
+      <p style="font-weight:600;margin-bottom:6px"><span lang="es">Qué pasa cuando se registra una venta</span><span lang="en">What happens when a sale is recorded</span></p>
+      <ol class="flow" lang="es">
+        <li>Llega <code>POST /ventas</code> con el cliente y los productos</li>
+        <li>Se bloquean las filas de esos productos</li>
+        <li>Se valida que haya stock de cada uno</li>
+        <li>Se descuenta el stock y se calculan los totales</li>
+        <li>Se confirma todo junto, o no se guarda nada</li>
+      </ol>
+      <ol class="flow" lang="en">
+        <li><code>POST /ventas</code> arrives with the customer and products</li>
+        <li>Those product rows are locked</li>
+        <li>Stock is checked for each one</li>
+        <li>Stock is decremented and totals are calculated</li>
+        <li>Everything commits together, or nothing is saved</li>
+      </ol>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div>
+      <p class="kind"><span lang="es">Proyecto personal · 2026</span><span lang="en">Personal project · 2026</span></p>
+      <h3><span lang="es">Buscador de Prospectos B2B</span><span lang="en">B2B Lead Finder</span></h3>
+      <p lang="es">Una herramienta de línea de comandos para encontrar, puntuar y seguir clientes potenciales: pequeños negocios de servicios en Estados Unidos, como empresas de limpieza. Toma los datos de APIs de mapas y cumple los términos de cada fuente.</p>
+      <p lang="en">A command-line tool to find, score and follow up potential clients: small service businesses in the US, such as cleaning companies. It pulls data from map APIs and follows each source's terms.</p>
+      <ul lang="es">
+        <li><b>Tres fuentes:</b> TomTom, OpenStreetMap y Google Places, con límites de uso para no pasarse del plan gratuito.</li>
+        <li><b>Mails públicos con respeto:</b> el rastreador lee robots.txt, hace pausas, se identifica y solo mira la web del propio negocio.</li>
+        <li><b>Mini CRM:</b> historial de contactos, estados y una lista de bajas permanente (CAN-SPAM).</li>
+        <li><b>Vencimiento de datos:</b> borra o refresca los datos según lo que permite cada API.</li>
+        <li>Exporta a Excel o CSV y tiene <b>46 tests</b> con HTTP simulado, en GitHub Actions.</li>
+      </ul>
+      <ul lang="en">
+        <li><b>Three sources:</b> TomTom, OpenStreetMap and Google Places, with usage caps to stay within free tiers.</li>
+        <li><b>Public emails, politely:</b> the crawler reads robots.txt, pauses between requests, identifies itself and only visits the business's own site.</li>
+        <li><b>Mini CRM:</b> contact history, statuses and a permanent do-not-contact list (CAN-SPAM).</li>
+        <li><b>Data expiry:</b> deletes or refreshes data according to each API's terms.</li>
+        <li>Exports to Excel or CSV and has <b>46 tests</b> with mocked HTTP, in GitHub Actions.</li>
+      </ul>
+      <div class="stack"><span>Python</span><span>SQLAlchemy</span><span>httpx</span><span>Typer</span><span>SQLite</span><span>TomTom API</span><span>OpenStreetMap</span><span>pytest</span></div>
+      <div class="plinks">
+        <a class="btn" href="https://github.com/carlosmarcial2411-commits/buscador-prospectos" target="_blank" rel="noopener"><span lang="es">Ver código</span><span lang="en">View code</span></a>
+      </div>
+    </div>
+    <div>
+      <pre class="term"><span class="c">$</span> python -m prospectos buscar \
+    --rubro "limpieza" --ciudad "Houston, TX"
+<span class="g">Fuente: tomtom | nuevos: 138 | actualizados: 21</span>
+<span class="c">$</span> python -m prospectos listar --min-puntaje 60
+<span class="c">$</span> python -m prospectos exportar --archivo llamadas.xlsx</pre>
+      <p class="cap" lang="es">Una búsqueda real: 159 empresas de limpieza de Houston en la base.</p>
+      <p class="cap" lang="en">A real search: 159 Houston cleaning businesses in the database.</p>
+      <div class="bars">
+        <p style="font-weight:600;margin:18px 0 8px"><span lang="es">Cómo se arma el puntaje de 0 a 100</span><span lang="en">How the 0–100 score is built</span></p>
+        <div class="bar"><span lang="es">Tiene teléfono</span><span lang="en">Has a phone</span><i class="r" style="width:100%">+35</i></div>
+        <div class="bar"><span lang="es">Nombre o apellido hispano</span><span lang="en">Hispanic name</span><i style="width:71%">+25</i></div>
+        <div class="bar"><span lang="es">No tiene sitio web</span><span lang="en">No website</span><i style="width:43%">+15</i></div>
+        <div class="bar"><span lang="es">Menos de 30 reseñas</span><span lang="en">Under 30 reviews</span><i style="width:43%">+15</i></div>
+        <div class="bar"><span lang="es">Tiene email público</span><span lang="en">Public email</span><i style="width:29%">+10</i></div>
+      </div>
+    </div>
+  </article>
+
+  <article class="proj" style="margin-bottom:0">
+    <div>
+      <p class="kind"><span lang="es">Proyecto académico · UTN · 2026 · en equipo</span><span lang="en">Academic project · UTN · 2026 · team</span></p>
+      <h3><span lang="es">Sistema backend con microservicios</span><span lang="en">Backend system with microservices</span></h3>
+      <p lang="es">Diseño y desarrollo en equipo de servicios y APIs REST en Python, con una arquitectura modular y distribuida.</p>
+      <p lang="en">Team design and development of backend services and REST APIs in Python, with a modular, distributed architecture.</p>
+    </div>
+    <div>
+      <ul lang="es" style="margin-top:0"><li>Persistencia y consultas en MongoDB, con validación de datos.</li><li>Trabajo en equipo con Git y GitHub: ramas, revisiones e integración.</li></ul>
+      <ul lang="en" style="margin-top:0"><li>Persistence and queries in MongoDB, with data validation.</li><li>Teamwork with Git and GitHub: branches, reviews and integration.</li></ul>
+      <div class="stack"><span>Python</span><span>REST</span><span>MongoDB</span><span>Git</span></div>
+    </div>
+  </article>
+</div></section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,3vw,40px);margin-top:28px}
+.skills h3{font-size:19px;padding-bottom:8px;border-bottom:2px solid var(--ink);margin-bottom:12px}
+.skills ul{list-style:none;padding:0;margin:0}.skills li{padding:5px 0;border-bottom:1px solid var(--pane)}
+@media(max-width:900px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:460px){.skills{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="conocimientos" class="band"><div class="wrap">
+  <h2><span lang="es">Conocimientos</span><span lang="en">Skills</span></h2>
+  <div class="skills">
+    <div><h3><span lang="es">Lenguajes</span><span lang="en">Languages</span></h3><ul><li>Python</li><li>SQL</li><li>Java</li><li>C++</li></ul></div>
+    <div><h3><span lang="es">Backend y datos</span><span lang="en">Backend &amp; data</span></h3><ul><li>FastAPI · Pydantic</li><li>SQLAlchemy</li><li>PostgreSQL · SQLite</li><li>MongoDB</li><li><span lang="es">APIs REST</span><span lang="en">REST APIs</span></li></ul></div>
+    <div><h3><span lang="es">Herramientas</span><span lang="en">Tools</span></h3><ul><li>Docker · Docker Compose</li><li>Git · GitHub</li><li>GitHub Actions (CI)</li><li>pytest · Ruff</li><li>Linux · Windows</li></ul></div>
+    <div><h3><span lang="es">Integraciones</span><span lang="en">Integrations</span></h3><ul><li>TomTom API</li><li>OpenStreetMap</li><li>Google Places API</li><li><span lang="es">Desarrollo asistido con IA</span><span lang="en">AI-assisted development</span></li></ul></div>
+  </div>
+</div></section>
+
+<style>
+#experiencia{border-top:1px solid var(--rule)}
+.tl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);margin-top:28px}
+.item .when{color:var(--slate);font-weight:600;font-size:15px}
+.item h3{font-size:22px;margin:4px 0 8px}
+.item ul{padding-left:20px;margin:8px 0 0;color:var(--mute)}
+@media(max-width:820px){.tl{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="experiencia" class="band"><div class="wrap">
+  <h2><span lang="es">Experiencia y estudios</span><span lang="en">Experience &amp; education</span></h2>
+  <div class="tl">
+    <div class="item">
+      <p class="when"><span lang="es">Ene. 2023 – actualidad · San Rafael (híbrido)</span><span lang="en">Jan 2023 – present · San Rafael (hybrid)</span></p>
+      <h3><span lang="es">Operaciones digitales, ventas y contenido · Shaaron Studio</span><span lang="en">Digital operations, sales &amp; content · Shaaron Studio</span></h3>
+      <ul lang="es"><li>Gestión comercial, asesoramiento y venta de productos e insumos profesionales.</li><li>Diseño de piezas promocionales y manejo de redes sociales.</li><li>Orden del catálogo y del inventario, y mejora de procesos diarios con herramientas digitales e IA.</li></ul>
+      <ul lang="en"><li>Commercial management, customer advice and sales of professional products and supplies.</li><li>Promotional graphics and social media management.</li><li>Catalog and inventory organization, and day-to-day process improvement with digital tools and AI.</li></ul>
+    </div>
+    <div class="item">
+      <p class="when"><span lang="es">2023 – 2028 (previsto)</span><span lang="en">2023 – 2028 (expected)</span></p>
+      <h3><span lang="es">Ingeniería en Sistemas de Información · UTN Facultad Regional San Rafael</span><span lang="en">Information Systems Engineering · UTN San Rafael</span></h3>
+      <ul lang="es"><li>Cursando 3.<sup>er</sup> año · promedio 7,5.</li><li>Bases de datos, arquitectura de software, desarrollo de software, sistemas operativos (UNIX), paradigmas de programación y análisis de sistemas.</li></ul>
+      <ul lang="en"><li>Currently in 3rd year · GPA 7.5/10.</li><li>Databases, software architecture, software development, operating systems (UNIX), programming paradigms and systems analysis.</li></ul>
+    </div>
+  </div>
+</div></section>
+
+<style>
+#contacto{background:var(--red);color:#fff}
+#contacto .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+#contacto p{font-size:18px;margin-top:14px}
+.clist{display:grid;gap:10px}
+.clist a,.clist button{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px;padding:0 18px;background:#fff;color:#121212;text-decoration:none;font-weight:600;border:0;font:600 16px Inter,sans-serif;cursor:pointer;width:100%;text-align:left}
+.clist small{color:#2e6f8e;font-weight:600;font-size:14px;flex:none}
+#contacto .btn:focus-visible,.clist a:focus-visible,.clist button:focus-visible{outline-color:#fff}
+@media(max-width:820px){#contacto .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contacto" class="band"><div class="wrap">
+  <div>
+    <h2><span lang="es">¿Hablamos?</span><span lang="en">Let's talk</span></h2>
+    <p lang="es">Estoy disponible para empezar ya, en trabajos remotos de backend, datos o entrenamiento de IA.</p>
+    <p lang="en">I'm available to start now, in remote backend, data or AI training roles.</p>
+  </div>
+  <div class="clist">
+    <button id="copy" type="button"><span>carlosmarcial2411@gmail.com</span><small id="copyl"><span lang="es">Copiar</span><span lang="en">Copy</span></small></button>
+    <a href="https://www.linkedin.com/in/carlos-valentin-reta-marcial-a3604b28a" target="_blank" rel="noopener"><span>LinkedIn</span><small>carlos-valentin-reta-marcial</small></a>
+    <a href="https://github.com/carlosmarcial2411-commits" target="_blank" rel="noopener"><span>GitHub</span><small>carlosmarcial2411-commits</small></a>
+    <a href="Carlos-Reta-Resume-EN.pdf" target="_blank" rel="noopener"><span lang="es">CV en inglés</span><span lang="en">Resume</span><small>PDF</small></a>
+  </div>
+</div></section>
+
+<style>
+footer{padding:20px max(5vw,16px);font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+</style>
+<footer><span>© 2026 Carlos Valentin Reta Marcial</span><span>San Rafael, Mendoza, Argentina</span></footer>
+
+<script>
+{
+  const root=document.documentElement;
+  const set=l=>{root.lang=l;try{localStorage.setItem('lang',l)}catch(e){}};
+  let start='es';
+  try{start=localStorage.getItem('lang')||start}catch(e){}
+  if(location.hash==='#en')start='en';
+  set(start);
+  document.getElementById('lang').addEventListener('click',()=>set(root.lang==='es'?'en':'es'));
+  const copy=document.getElementById('copy'),lab=document.getElementById('copyl');
+  copy.addEventListener('click',async()=>{
+    try{await navigator.clipboard.writeText('carlosmarcial2411@gmail.com');lab.textContent=root.lang==='es'?'Copiado':'Copied'}
+    catch(e){lab.textContent=root.lang==='es'?'Copialo a mano':'Copy it by hand'}
+  });
+}
+</script>
+</body>
+</html>
