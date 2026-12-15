@@ -126,7 +126,7 @@ nav .links a:hover{color:var(--red)}
       <rect x="4" y="5" width="214" height="52" rx="26" fill="#121212" opacity=".16"/>
       <rect width="214" height="52" rx="26" fill="#fff" stroke="#121212" stroke-width="2"/>
       <circle cx="28" cy="26" r="15" fill="#4fb37a"/><path d="M21 26l5 5 9-10" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="54" y="32" font-family="Inter,sans-serif" font-size="16" font-weight="700" fill="#121212">64 tests · CI ok</text>
+      <text x="54" y="32" font-family="Inter,sans-serif" font-size="16" font-weight="700" fill="#121212">82 tests · CI ok</text>
     </g>
   </svg>
 </div></header>
@@ -140,8 +140,8 @@ nav .links a:hover{color:var(--red)}
 </style>
 <section class="facts" aria-label="Datos clave">
   <div><b>3.<sup>er</sup> año</b><span lang="es">Ing. en Sistemas, UTN San Rafael · promedio 7,5</span><span lang="en">Systems Engineering, UTN · GPA 7.5/10</span></div>
-  <div><b>2</b><span lang="es">proyectos propios publicados, con demo y código</span><span lang="en">personal projects published, with demo and code</span></div>
-  <div><b>64</b><span lang="es">tests automatizados que corren en cada push</span><span lang="en">automated tests running on every push</span></div>
+  <div><b>3</b><span lang="es">proyectos propios publicados, con código abierto</span><span lang="en">personal projects published, with open code</span></div>
+  <div><b>82</b><span lang="es">tests automatizados que corren en cada push</span><span lang="en">automated tests running on every push</span></div>
   <div><b>B1</b><span lang="es">inglés intermedio · español nativo</span><span lang="en">intermediate English · native Spanish</span></div>
 </section>
 
@@ -294,6 +294,51 @@ nav .links a:hover{color:var(--red)}
     </div>
   </article>
 
+  <article class="proj">
+    <div>
+      <p class="kind"><span lang="es">Proyecto personal · 2026 · se actualiza cada semana</span><span lang="en">Personal project · 2026 · updated weekly</span></p>
+      <h3><span lang="es">Radar de empleo tech</span><span lang="en">Tech Job Market Radar</span></h3>
+      <p lang="es">Un tablero que muestra qué tecnologías se piden, cuánto se paga y cuánto trabajo remoto hay en las ofertas tech de Latinoamérica, con datos públicos de Get on Board. Corre solo todos los lunes.</p>
+      <p lang="en">A dashboard showing which technologies are in demand, what they pay and how much remote work there is in Latin American tech jobs, using Get on Board's public data. It runs by itself every Monday.</p>
+      <ul lang="es">
+        <li><b>Recolección responsable:</b> recorre la API pública respetando su límite de pedidos y reintenta ante errores 429.</li>
+        <li><b>Análisis con pandas:</b> medianas y percentiles de sueldo por seniority y por tecnología, modalidad de trabajo y un foco en Python.</li>
+        <li><b>Automatizado:</b> GitHub Actions recolecta, guarda el historial y publica el tablero en GitHub Pages.</li>
+        <li><b>Respeta los términos:</b> solo publica estadísticas agregadas, con Get on Board como fuente.</li>
+        <li><b>18 tests</b> que simulan la API con httpx.</li>
+      </ul>
+      <ul lang="en">
+        <li><b>Responsible collection:</b> walks the public API within its rate limit and retries on 429 errors.</li>
+        <li><b>pandas analysis:</b> salary medians and percentiles by seniority and technology, work modality and a Python focus.</li>
+        <li><b>Automated:</b> GitHub Actions collects, keeps the history and publishes the dashboard on GitHub Pages.</li>
+        <li><b>Follows the terms:</b> publishes only aggregate statistics, crediting Get on Board.</li>
+        <li><b>18 tests</b> that mock the API with httpx.</li>
+      </ul>
+      <div class="stack"><span>Python</span><span>pandas</span><span>httpx</span><span>pytest</span><span>GitHub Actions</span><span>GitHub Pages</span><span>JavaScript</span></div>
+      <div class="plinks">
+        <a class="btn main" href="https://carlosmarcial2411-commits.github.io/radar-empleo-tech/" target="_blank" rel="noopener"><span lang="es">Ver el tablero</span><span lang="en">See the dashboard</span></a>
+        <a class="btn" href="https://github.com/carlosmarcial2411-commits/radar-empleo-tech" target="_blank" rel="noopener"><span lang="es">Ver código</span><span lang="en">View code</span></a>
+      </div>
+    </div>
+    <div>
+      <p style="font-weight:600;margin-bottom:6px"><span lang="es">Cómo funciona</span><span lang="en">How it works</span></p>
+      <ol class="flow" lang="es">
+        <li>Cada lunes, GitHub Actions arranca el programa</li>
+        <li>Recorre las ofertas de 7 categorías tech</li>
+        <li>Normaliza seniority, sueldo, modalidad y tecnologías</li>
+        <li>Calcula las estadísticas con pandas</li>
+        <li>Publica el tablero actualizado</li>
+      </ol>
+      <ol class="flow" lang="en">
+        <li>Every Monday, GitHub Actions starts the program</li>
+        <li>It walks the jobs in 7 tech categories</li>
+        <li>It normalizes seniority, salary, modality and technologies</li>
+        <li>It computes the statistics with pandas</li>
+        <li>It publishes the updated dashboard</li>
+      </ol>
+    </div>
+  </article>
+
   <article class="proj" style="margin-bottom:0">
     <div>
       <p class="kind"><span lang="es">Proyecto académico · UTN · 2026 · en equipo</span><span lang="en">Academic project · UTN · 2026 · team</span></p>
@@ -320,9 +365,9 @@ nav .links a:hover{color:var(--red)}
   <h2><span lang="es">Conocimientos</span><span lang="en">Skills</span></h2>
   <div class="skills">
     <div><h3><span lang="es">Lenguajes</span><span lang="en">Languages</span></h3><ul><li>Python</li><li>SQL</li><li>Java</li><li>C++</li></ul></div>
-    <div><h3><span lang="es">Backend y datos</span><span lang="en">Backend &amp; data</span></h3><ul><li>FastAPI · Pydantic</li><li>SQLAlchemy</li><li>PostgreSQL · SQLite</li><li>MongoDB</li><li><span lang="es">APIs REST</span><span lang="en">REST APIs</span></li></ul></div>
+    <div><h3><span lang="es">Backend y datos</span><span lang="en">Backend &amp; data</span></h3><ul><li>FastAPI · Pydantic</li><li>pandas</li><li>SQLAlchemy</li><li>PostgreSQL · SQLite</li><li>MongoDB</li><li><span lang="es">APIs REST</span><span lang="en">REST APIs</span></li></ul></div>
     <div><h3><span lang="es">Herramientas</span><span lang="en">Tools</span></h3><ul><li>Docker · Docker Compose</li><li>Git · GitHub</li><li>GitHub Actions (CI)</li><li>pytest · Ruff</li><li>Linux · Windows</li></ul></div>
-    <div><h3><span lang="es">Integraciones</span><span lang="en">Integrations</span></h3><ul><li>TomTom API</li><li>OpenStreetMap</li><li>Google Places API</li><li><span lang="es">Desarrollo asistido con IA</span><span lang="en">AI-assisted development</span></li></ul></div>
+    <div><h3><span lang="es">Integraciones</span><span lang="en">Integrations</span></h3><ul><li>Get on Board API</li><li>TomTom API</li><li>OpenStreetMap</li><li>Google Places API</li><li><span lang="es">Desarrollo asistido con IA</span><span lang="en">AI-assisted development</span></li></ul></div>
   </div>
 </div></section>
 
